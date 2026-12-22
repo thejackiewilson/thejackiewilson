@@ -16,7 +16,7 @@
 
 You can reach me on the following:
  
-  Twitter / X : jackiewwilson
+  Twitter / X : jackiewilson00
   
   LinkedIn: Jackie Wilson, MBA 
    
